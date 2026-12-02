@@ -4,3 +4,4 @@ keras
 pip==5.2
 pandas
 pytorch
+seaborn
